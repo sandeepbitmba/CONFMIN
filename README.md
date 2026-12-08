@@ -149,9 +149,6 @@ https://github.com/sandeepbitmba/CONFMIN
 ## Author
 
 **Sandeep Bhattacharjee**  
-Assistant Professor  
-Amity University, Kolkata  
-West Bengal, India
 
 ## License
 
