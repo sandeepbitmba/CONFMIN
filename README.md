@@ -103,4 +103,60 @@ Launch Jupyter Notebook:
 jupyter notebook
 ```
 
-Open `CONFMIN_final.ipyn
+Open `CONFMIN_final.ipynb` and follow its data-loading instructions before executing the cells.
+
+*Note: Additional packages may be required depending on the notebook implementation. The notebook's import and installation cells should be treated as the definitive dependency instructions.*
+
+## Experimental Evaluation
+
+The computational investigation considers the proposed optimization framework alongside conventional annotation aggregation approaches.
+
+The evaluation focuses on:
+
+- Overall classification performance.
+- Balanced accuracy and macro-averaged performance measures.
+- Minority-class recall and F1-score.
+- Preservation of correct minority evidence.
+- Incorrect minority overrides.
+- Sensitivity to optimization weights.
+- Sensitivity to minority-evidence preservation constraints.
+
+The experimental results are provided in the `MOMEPM_Experimental_Results` directory. These outputs should be interpreted in conjunction with the corresponding methodological definitions and evaluation procedures in the notebook.
+
+## Reproducibility
+
+This repository is intended to support transparency and reproducibility of the computational experiments associated with the research.
+
+The notebook, datasets, and experimental outputs are maintained together to facilitate examination of the data-processing procedures, optimization framework, comparative analysis, and resulting findings.
+
+Researchers reproducing the experiments should retain the original data, follow the notebook's execution sequence, and use the same experimental configurations when comparing results.
+
+## Research Contribution
+
+The central contribution of CONFMIN is the investigation of a multi-objective optimization perspective on crowdsourced annotation aggregation.
+
+The framework moves beyond the assumption that the most frequently selected label must always represent the best aggregation outcome. Instead, it examines how confidence, reliability, consensus, and minority evidence can jointly inform the aggregation decision.
+
+This perspective is particularly relevant to annotation settings in which disagreement may reflect useful information rather than simply annotation noise.
+
+## Citation
+
+If you use this repository in academic work, please cite the associated research manuscript once its publication details are available.
+
+**Repository:**  
+https://github.com/sandeepbitmba/CONFMIN
+
+## Author
+
+**Sandeep Bhattacharjee**  
+Assistant Professor  
+Amity University, Kolkata  
+West Bengal, India
+
+## License
+
+A formal open-source licence should be added to this repository before reuse and redistribution permissions are claimed. Until then, please contact the author regarding permission to reuse the code or research materials.
+
+---
+
+**Repository:** https://github.com/sandeepbitmba/CONFMIN
