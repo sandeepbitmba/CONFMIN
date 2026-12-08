@@ -1,0 +1,2 @@
+A_to_B_corrected,B_to_A_corrected,discordant_pairs,exact_p_value,accuracy_difference_optimized_minus_majority,bootstrap_95CI_lower,bootstrap_95CI_upper,n_cases
+2,0,2,0.5,0.08,0.0,0.2,25
